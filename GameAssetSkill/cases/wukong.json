@@ -1,0 +1,58 @@
+{
+  "forbid": {
+    "frames": [
+      1,
+      121
+    ],
+    "pairs": [
+      [
+        "mesh:Tail",
+        "part:Bracer.L"
+      ],
+      [
+        "mesh:Tail",
+        "mesh:Body"
+      ],
+      [
+        "mesh:Tail",
+        "part:Skirt"
+      ],
+      [
+        "mesh:Tail",
+        "part:Sleeve.L"
+      ]
+    ]
+  },
+  "views": [
+    {
+      "name": "tail",
+      "target": [
+        0.43,
+        -0.025,
+        1.135
+      ],
+      "offset": [
+        -1.2,
+        1.7,
+        0.1
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.4,
+      "frames": [
+        114,
+        115,
+        116,
+        119,
+        121
+      ],
+      "modes": [
+        "original"
+      ],
+      "size": [
+        640,
+        500
+      ],
+      "samples": 6
+    }
+  ]
+}

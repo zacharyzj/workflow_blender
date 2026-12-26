@@ -1,0 +1,73 @@
+{
+  "order": {"names":["Btn_01","Btn_02","Btn_03"],"axis":[1,0,0]},
+  "size_mm": [
+    240,
+    90.5,
+    199
+  ],
+  "size_tol_mm": 0.1,
+  "press": [
+    {
+      "name": "Btn_01",
+      "delta_mm": [
+        0,
+        2,
+        0
+      ],
+      "tolerance_mm": 0.01,
+      "panel": "Body",
+      "min_face_mm": 0
+    },
+    {
+      "name": "Btn_02",
+      "delta_mm": [
+        0,
+        2,
+        0
+      ],
+      "tolerance_mm": 0.01,
+      "panel": "Body",
+      "min_face_mm": 0
+    },
+    {
+      "name": "Btn_03",
+      "delta_mm": [
+        0,
+        2,
+        0
+      ],
+      "tolerance_mm": 0.01,
+      "panel": "Body",
+      "min_face_mm": 0
+    }
+  ],
+  "views": [
+    {
+      "name": "radio",
+      "target": [
+        0,
+        -0.005,
+        0.098
+      ],
+      "offset": [
+        0.21,
+        -0.46,
+        0.12
+      ],
+      "projection": "PERSP",
+      "fov_deg": 35,
+      "frames": [
+        1
+      ],
+      "modes": [
+        "original",
+        "clay"
+      ],
+      "size": [
+        720,
+        560
+      ],
+      "samples": 8
+    }
+  ]
+}
