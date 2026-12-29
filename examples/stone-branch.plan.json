@@ -1,0 +1,34 @@
+{
+  "assets": [
+    {
+      "id": "cobblestone_floor_06",
+      "targets": [
+        {
+          "objects": [
+            "Courtyard"
+          ],
+          "materials": [
+            "Gravel"
+          ],
+          "mapping": "box_m",
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "dry_branches_medium_01",
+      "placements": [
+        {
+          "at_m": [
+            0,
+            0,
+            0
+          ],
+          "height_m": 0.248,
+          "yaw_deg": 57,
+          "part": "dry_branches_medium_01_a"
+        }
+      ]
+    }
+  ]
+}

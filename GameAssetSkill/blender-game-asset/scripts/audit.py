@@ -13,7 +13,7 @@ import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 PASS, FAIL, GAP = "通过", "需修改", "证据不足"
 
 
@@ -95,7 +95,7 @@ def inventory(objs, unit):
         if len(pts):
             low.append(pts.min(axis=0))
             high.append(pts.max(axis=0))
-        names = [mat.name for mat in m.materials if mat]
+        names = [slot.material.name for slot in obj.evaluated_get(dg).material_slots if slot.material]
         materials.update(names)
         m.calc_loop_triangles()
         items.append(dict(name=obj.name, part=group(obj), vertices=len(pts),

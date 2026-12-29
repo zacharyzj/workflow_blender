@@ -1,4 +1,4 @@
 interface:
   display_name: "Blender 游戏资产制作与验收"
-  short_description: "把玩法需求拆成制作单，检查可动件、逐帧穿模和交付文件，输出可复测记录"
-  default_prompt: "用 $blender-game-asset 处理这份游戏资产，按玩家视角和玩法动作逐项验证，并列出还需要在引擎里测的内容。"
+  short_description: "用建模、扫描件与 PBR 制作游戏资产，对照画面并验证交互、穿模和导出"
+  default_prompt: "用 $blender-game-asset 制作或验收这份游戏资产。按需组合参数化结构、扫描件和 PBR，给出同机位对照、预算变化与还需在引擎中验证的内容。"

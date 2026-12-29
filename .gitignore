@@ -11,6 +11,7 @@
 /GameAssetSkill/cases/*
 !/GameAssetSkill/cases/radio.json
 !/GameAssetSkill/cases/wukong.json
+!/GameAssetSkill/cases/hawthorn.json
 !/GameAssetSkill/cases/reversed.json
 !/GameAssetSkill/cases/missing.json
 
